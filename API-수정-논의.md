@@ -12,7 +12,7 @@ POST /users:id
 POST /user:id
 ```
 - id: 사용자의 아이디 입니다 (픽미업 DB 기준)
-
+* * * 
 ### 2. 유저 정보 수정하기
 [기존]
 ```http
@@ -23,6 +23,7 @@ PUT /users:id
 PUT /user:id
 ```
 - id: 사용자의 아이디 입니다 (픽미업 DB 기준)
+* * * 
 
 ### 3. 유저의 프로젝트 게시물 불러오기
 [기존]
@@ -34,6 +35,7 @@ GET /projects/user/:id
 GET /user/:id/projects
 ```
 - id: 사용자의 아이디 입니다 (픽미업 DB 기준)
+* * * 
 
 ### 4. 유저의 포트폴리오 게시물 불러오기
 [기존]
